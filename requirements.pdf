@@ -1,0 +1,132 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Length 2833 >>
+stream
+BT
+/F1 10 Tf
+50 790 Td
+14 TL
+(Requirements Document: CLI Memory Match) Tj T*
+() Tj T*
+(Overview) Tj T*
+() Tj T*
+(CLI Memory Match is a command-line card matching game. The game uses a 4x4 board containing) Tj T*
+(  8 pairs of cards. Each card has a symbol from A to H, and each symbol appears exactly) Tj T*
+(  twice.) Tj T*
+() Tj T*
+(At the start of each game, the cards are shuffled and placed face down. On each turn, the) Tj T*
+(  user chooses two hidden cards. If the two selected cards have the same symbol, the pair) Tj T*
+(  remains visible. If the two selected cards do not match, the cards are shown for that turn) Tj T*
+(  and then become hidden again. The game counts how many pair guesses the user has) Tj T*
+(  attempted. The game ends when all the pairs are matched and visible.) Tj T*
+() Tj T*
+(Requirements) Tj T*
+() Tj T*
+(1. When the game starts, the system shall create and shuffle a 4x4 board with 16 cards. The) Tj T*
+(  board shall contain exactly two cards for each symbol from A to H.) Tj T*
+() Tj T*
+(2. The board shall display matched cards by their symbols and unmatched hidden cards by) Tj T*
+(  their position numbers from 1 to 16.) Tj T*
+() Tj T*
+(3. The game shall start with the attempt count set to 0, and it shall print the current) Tj T*
+(  board and attempt count during play.) Tj T*
+() Tj T*
+(4. On each turn, the system shall ask the user to enter two card positions.) Tj T*
+() Tj T*
+(5. The system shall reject invalid input with an error message. Invalid input shall not) Tj T*
+(  change the board or attempt count.) Tj T*
+() Tj T*
+(6. User input shall be valid only if both positions are numbers from 1 to 16, the two) Tj T*
+(  positions are different, and both selected cards are currently hidden unmatched cards.) Tj T*
+(  After valid user input, the system shall increase the attempt count by 1 and reveal the) Tj T*
+(  two selected cards.) Tj T*
+() Tj T*
+(7. If the two selected cards match, the system shall mark that pair as matched and keep it) Tj T*
+(  visible. If they do not match, the system shall show both symbols for that turn and then) Tj T*
+(  keep those cards hidden on the next board.) Tj T*
+() Tj T*
+(8. The game shall end when all 8 pairs have been matched. At the end, the system shall print) Tj T*
+(  the final attempt count and a completion message.) Tj T*
+() Tj T*
+(Example Interaction) Tj T*
+() Tj T*
+(The game starts and prints a 4x4 board:) Tj T*
+() Tj T*
+( 1  2  3  4) Tj T*
+( 5  6  7  8) Tj T*
+( 9 10 11 12) Tj T*
+(13 14 15 16) Tj T*
+() Tj T*
+(Attempts: 0) Tj T*
+(Choose two cards:) Tj T*
+() Tj T*
+(The user enters 1 5. The game increases the attempt count to 1 and reveals the cards at) Tj T*
+(  positions 1 and 5. If both cards are C, the game marks them as matched and prints the) Tj T*
+(  updated board with C visible in positions 1 and 5:) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 723 >>
+stream
+BT
+/F1 10 Tf
+50 790 Td
+14 TL
+( C  2  3  4) Tj T*
+( C  6  7  8) Tj T*
+( 9 10 11 12) Tj T*
+(13 14 15 16) Tj T*
+() Tj T*
+(If the cards do not match, the game prints both symbols for that turn, then those positions) Tj T*
+(  remain hidden on the next printed board. First, the game briefly shows the selected cards:) Tj T*
+() Tj T*
+( A  2  3  4) Tj T*
+( B  6  7  8) Tj T*
+( 9 10 11 12) Tj T*
+(13 14 15 16) Tj T*
+() Tj T*
+(Then the game makes those cards hidden again:) Tj T*
+() Tj T*
+( 1  2  3  4) Tj T*
+( 5  6  7  8) Tj T*
+( 9 10 11 12) Tj T*
+(13 14 15 16) Tj T*
+() Tj T*
+(The game continues until every pair has been matched. Then the game prints the final attempt) Tj T*
+(  count and a completion message.) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000189 00000 n 
+0000003074 00000 n 
+0000003200 00000 n 
+0000003974 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4100
+%%EOF
